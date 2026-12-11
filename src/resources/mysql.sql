@@ -68,7 +68,6 @@ CREATE TABLE inscription (
     CONSTRAINT fk_inscription_stage
         FOREIGN KEY (stg_id) REFERENCES stage(stg_id)
 );
-```[cite: 1]
 
 CREATE USER IF NOT EXISTS 'admincode'@'localhost' IDENTIFIED BY 'admin';
 
