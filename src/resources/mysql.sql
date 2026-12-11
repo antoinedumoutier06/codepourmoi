@@ -19,6 +19,6 @@ FLUSH PRIVILEGES;
 
 CREATE USER IF NOT EXISTS 'admincode'@'%' IDENTIFIED BY 'admin';
 
-GRANT ALL PRIVILEGES ON codepourmoi.* TO 'admincode'@'localhost';
+GRANT ALL PRIVILEGES ON codepourmoi.* TO 'admincode'@'%';
 
 FLUSH PRIVILEGES;
