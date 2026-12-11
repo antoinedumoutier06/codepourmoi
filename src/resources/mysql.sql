@@ -12,6 +12,7 @@ CREATE TABLE personne (
     per_nom VARCHAR(100) NOT NULL,
     per_prenom VARCHAR(100) NOT NULL,
     per_email VARCHAR(150) NOT NULL UNIQUE,
+    per_mot_de_passe VARCHAR(255) NOT NULL,
     per_telephone VARCHAR(30),
     rol_id INT NOT NULL,
     CONSTRAINT fk_personne_role
