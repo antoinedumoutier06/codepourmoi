@@ -16,3 +16,9 @@ CREATE USER IF NOT EXISTS 'admincode'@'localhost' IDENTIFIED BY 'admin';
 GRANT ALL PRIVILEGES ON codepourmoi.* TO 'admincode'@'localhost';
 
 FLUSH PRIVILEGES;
+
+CREATE USER IF NOT EXISTS 'admincode'@'%' IDENTIFIED BY 'admin';
+
+GRANT ALL PRIVILEGES ON codepourmoi.* TO 'admincode'@'localhost';
+
+FLUSH PRIVILEGES;
