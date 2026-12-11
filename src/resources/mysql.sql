@@ -10,3 +10,9 @@ CREATE TABLE IF NOT EXISTS utilisateur (
     role VARCHAR(50) NULL,
     PRIMARY KEY (id)
 ) ENGINE=InnoDB;
+
+CREATE USER IF NOT EXISTS 'admincode'@'localhost' IDENTIFIED BY 'admin';
+
+GRANT ALL PRIVILEGES ON codepourmoi.* TO 'admincode'@'localhost';
+
+FLUSH PRIVILEGES;
